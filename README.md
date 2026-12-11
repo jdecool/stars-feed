@@ -223,7 +223,7 @@
 
 ## C# # 
 
-- [KnifeLemon/Filee](https://github.com/KnifeLemon/Filee) - Free, open-source file converter. Convert 263 formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio, e-books and archives. No upload, no Office needed.
+- [KnifeLemon/Filee](https://github.com/KnifeLemon/Filee) - Free, open-source file converter. Convert 300+ formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio, e-books and archives. No upload, no Office needed..
 - [naimulkarim/TicketingSystem](https://github.com/naimulkarim/TicketingSystem) - 
 - [jsakamoto/WhoisClient.NET](https://github.com/jsakamoto/WhoisClient.NET) - This is a .NET class library that implements a WHOIS client.
 - [StefanTheCode/.NET-Roadmap-2026](https://github.com/StefanTheCode/.NET-Roadmap-2026) - 
@@ -1029,6 +1029,7 @@
 
 ## JavaScript 
 
+- [gwerneckp/vidaa-tv-spyware](https://github.com/gwerneckp/vidaa-tv-spyware) - What my Hisense VIDAA TV does in the background: ACR viewing tracking, decoded and captured, and how to turn it off
 - [pullboard-dev/pullboard](https://github.com/pullboard-dev/pullboard) - Autonomous development for real products. You set the standard. Declare your vision. Walk away. It builds.
 - [8rank/iKnow](https://github.com/8rank/iKnow) - Viz. Apple IntelligencePlatform store
 - [heydamir/unslop](https://github.com/heydamir/unslop) - A Claude skill that turns vibecoded, AI-looking UI into a designed interface
@@ -1133,6 +1134,7 @@
 - [Tom32i/synchroplayer](https://github.com/Tom32i/synchroplayer) - Synchronized video player for watching videos together remotely.
 - [nbrownus/streamstash](https://github.com/nbrownus/streamstash) - Log aggregating, filtering, redirecting service
 - [jhuckaby/Cronicle](https://github.com/jhuckaby/Cronicle) - A simple, distributed task scheduler and runner with a web based UI.
+- [Toxantron/scrumonline](https://github.com/Toxantron/scrumonline) - PHP web app for planning poker
 - [checkly/headless-recorder](https://github.com/checkly/headless-recorder) - Chrome extension that records your browser interactions and generates a Playwright or Puppeteer script.
 - [chrnorm/deployment-action](https://github.com/chrnorm/deployment-action) - GitHub action to create a Deployment
 - [danburzo/percollate](https://github.com/danburzo/percollate) - A command-line tool to turn web pages into readable PDF, EPUB, HTML, or Markdown docs.
@@ -1415,7 +1417,7 @@
 - [Reportr/dashboard](https://github.com/Reportr/dashboard) - Your life's personal dashboard.
 - [benweet/stackedit](https://github.com/benweet/stackedit) - In-browser Markdown editor
 - [raganwald/javascript-allonge](https://github.com/raganwald/javascript-allonge) - Markdown source for the book "JavaScript Allongé"
-- [phaserjs/phaser](https://github.com/phaserjs/phaser) - Phaser is a fun, free and fast 2D game framework for making HTML5 games for desktop and mobile web browsers, supporting Canvas and WebGL rendering.
+- [phaserjs/phaser](https://github.com/phaserjs/phaser) - Phaser is a fun, free and fast game framework for making HTML5 games for desktop and mobile web browsers.
 - [mrspeaker/js13k](https://github.com/mrspeaker/js13k) - js13k entry
 - [dobtco/formbuilder](https://github.com/dobtco/formbuilder) - [Needs Maintainer] Formbuilder is a small graphical interface for letting users build their own webforms.
 - [juliangruber/review](https://github.com/juliangruber/review) - Visual regression testing tool for responsive websites
@@ -1961,7 +1963,7 @@
 - [anystack-sh/porter](https://github.com/anystack-sh/porter) - Spin up your development background processes with ease 🪄
 - [OpnForm/OpnForm](https://github.com/OpnForm/OpnForm) - Beautiful Open-Source Form Builder
 - [phel-lang/phel-lang](https://github.com/phel-lang/phel-lang) - A functional, Lisp-inspired language that compiles to PHP. Inspired by Clojure, Phel brings macros, persistent data structures, and expressive functional idioms to the PHP ecosystem.
-- [shlinkio/shlink](https://github.com/shlinkio/shlink) - The definitive self-hosted URL shortener
+- [getshlink/shlink](https://github.com/getshlink/shlink) - The definitive self-hosted URL shortener
 - [lightswitch05/php-version-audit](https://github.com/lightswitch05/php-version-audit) - Audit your PHP version for known CVEs and patches
 - [maglnet/ComposerRequireChecker](https://github.com/maglnet/ComposerRequireChecker) - A CLI tool to check whether a specific composer package uses imported symbols that aren't part of its direct composer dependencies
 - [brendt/php-sparkline](https://github.com/brendt/php-sparkline) - Generate GitHub style sparkline graphs with PHP
@@ -2052,7 +2054,7 @@
 - [machitgarha/phirs](https://github.com/machitgarha/phirs) - Library providing cross-platform user directory paths, such as config and cache
 - [lucasdotvin/laravel-soulbscription](https://github.com/lucasdotvin/laravel-soulbscription) - A straightforward interface to handle subscriptions and feature consumption.
 - [kra8/laravel-snowflake](https://github.com/kra8/laravel-snowflake) - This Laravel package to generate 64 bit identifier like the snowflake within Twitter.
-- [mateusjunges/laravel-kafka](https://github.com/mateusjunges/laravel-kafka) - Use Kafka Producers and Consumers in your laravel app with ease!
+- [laravel-kafka/php](https://github.com/laravel-kafka/php) - Use Kafka Producers and Consumers in your laravel app with ease!
 - [marvinrabe/laravel-wizards](https://github.com/marvinrabe/laravel-wizards) - 🧙‍♂️ Simple Wizard Controller for Laravel.
 - [hmones/laravel-digest](https://github.com/hmones/laravel-digest) - Simple way to convert your emails into configurable digests
 - [jawira/case-converter](https://github.com/jawira/case-converter) - Convert strings between 13 naming conventions: Snake case, Camel case, Kebab case, Pascal case, Ada case, Train case, Cobol case, Macro case, Upper case, Lower case, Title case, Sentence case and Dot 
@@ -2100,7 +2102,6 @@
 - [beyondcode/httpdump](https://github.com/beyondcode/httpdump) - Easily inspect incoming HTTP Requests
 - [spatie/laravel-stubs](https://github.com/spatie/laravel-stubs) - The default Laravel stubs modified to our liking
 - [themsaid/ibis](https://github.com/themsaid/ibis) - A PHP tool that helps you write eBooks in markdown and convert to PDF.
-- [Toxantron/scrumonline](https://github.com/Toxantron/scrumonline) - PHP web app for planning poker
 - [remotelyliving/php-dns](https://github.com/remotelyliving/php-dns) - A DNS abstraction for PHP
 - [FakerPHP/Faker](https://github.com/FakerPHP/Faker) - Faker is a PHP library that generates fake data for you
 - [fxpio/foxy](https://github.com/fxpio/foxy) - A fast, reliable, and secure NPM/Yarn/pnpm bridge for Composer
@@ -3315,6 +3316,7 @@
 
 ## TypeScript 
 
+- [LilianMLG/revo-flow](https://github.com/LilianMLG/revo-flow) - Claude Code mod: one request becomes a plan and a team of sub-agents with live progress, and a verification gate (lint, types, related tests, optional proof in Chrome or on a phone) must pass before t
 - [rchrp/Blame](https://github.com/rchrp/Blame) - Don't just read the diff. See your app run. A free, open-source desktop app that runs coding agents in parallel and gives every task its own running copy of your app: containers, ports and database.
 - [gplanchat/awf-workflow-openspec-tdd](https://github.com/gplanchat/awf-workflow-openspec-tdd) - 
 - [MapleSpire/maplespire](https://github.com/MapleSpire/maplespire) - Collaborative C4 architecture modelling and diagramming — offline-first, real-time, self-hostable (AGPL-3.0)
