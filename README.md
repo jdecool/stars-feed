@@ -2165,7 +2165,7 @@
 - [GeniusesOfSymfony/WebSocketBundle](https://github.com/GeniusesOfSymfony/WebSocketBundle) - :part_alternation_mark: Websocket server for Symfony applications (powered by Ratchet), includes a Autobahn.JS based JavaScript client
 - [monicahq/monica](https://github.com/monicahq/monica) - Personal CRM and backend for your agents. Remember everything about your friends, family and business relationships.
 - [structurizr-php/structurizr-php](https://github.com/structurizr-php/structurizr-php) - 🗺 https://structurizr.com library for PHP - generate architecture diagrams from code
-- [sanchescom/php-wifi](https://github.com/sanchescom/php-wifi) - Cross-platform PHP library for Wi-Fi: scan, join, known networks, and on Linux a hotspot and a watchdog that keeps a headless device (Raspberry Pi) online. Verified on real hardware.
+- [sanchescom/php-wifi](https://github.com/sanchescom/php-wifi) - Cross-platform PHP library for Wi-Fi: scan, join, known networks, a Wi-Fi heatmap over your floor plan, and on Linux a hotspot and a watchdog that keeps a headless device (Raspberry Pi) online. Verifi
 - [webmozarts/console-parallelization](https://github.com/webmozarts/console-parallelization) - Enables the parallelization of Symfony Console commands.
 - [babeuloula/github-pr-review](https://github.com/babeuloula/github-pr-review) - Stop wasting time on code review, simplify you life with PR management on Github.
 - [Innmind/HttpTransport](https://github.com/Innmind/HttpTransport) - 
@@ -2604,6 +2604,7 @@
 
 ## Python 
 
+- [disler/super-simple-software-factory](https://github.com/disler/super-simple-software-factory) - Repeatable agents-plus-code workflows, packaged as one skill, stamped into any repo. Deterministic Python owns the graph; coding agents are bounded nodes inside it.
 - [FlorianBruniaux/claude-code-ultimate-guide](https://github.com/FlorianBruniaux/claude-code-ultimate-guide) - The most comprehensive Claude Code guide: agentic workflows, hooks, skills, MCP servers, quizzes, and production-ready templates. 430K+ lines.
 - [quentin-py/open-lunii](https://github.com/quentin-py/open-lunii) - Create and narrate family stories for Lunii v3 with local AI and VoiceStudio voice cloning.
 - [warpdotdev/warp-factory-examples](https://github.com/warpdotdev/warp-factory-examples) - Example configurations for Warp Factories, defined as files
@@ -2740,7 +2741,7 @@
 - [pkkid/x11pygrid](https://github.com/pkkid/x11pygrid) - Quickly move windows around the an X11 desktop
 - [threat9/routersploit](https://github.com/threat9/routersploit) - Exploitation Framework for Embedded Devices
 - [namuan/http-rider](https://github.com/namuan/http-rider) - Simple and Powerful desktop client for working with JSON APIs
-- [GNS3/gns3-gui](https://github.com/GNS3/gns3-gui) - GNS3 Graphical Network Simulator
+- [GNS3/gns3-gui](https://github.com/GNS3/gns3-gui) - Desktop interface for GNS3
 - [marblexu/PythonPlantsVsZombies](https://github.com/marblexu/PythonPlantsVsZombies) - a simple PlantsVsZombies game
 - [eerovil/TrackLater](https://github.com/eerovil/TrackLater) - TrackLater helps you track time after-the-fact by combining clues and showing your day on a simple timeline view.
 - [axi0mX/ipwndfu](https://github.com/axi0mX/ipwndfu) - open-source jailbreaking tool for many iOS devices
@@ -2945,7 +2946,7 @@
 
 - [FlorianBruniaux/ccboard](https://github.com/FlorianBruniaux/ccboard) - Monitor Claude Code sessions, costs, config, hooks, agents & MCP servers from a single Rust binary — TUI (9 tabs) + Web interface with live process tracking, budget alerts, and 30-day forecasting
 - [guillaume-gagnaire/escouade](https://github.com/guillaume-gagnaire/escouade) - Escouade, l'environnement de développement pensé pour les agents (ADE) : planifier, coder, relire et tester, livrer, avec des agents en parallèle. Windows, macOS et Linux, gratuit et open source.
-- [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) - Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.
+- [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) - Rewrite your app in Rust, piece by piece, checked against the original at every step. Claude Code plugin and skill that also works in Codex and Cursor. Ports TypeScript, JavaScript, Python, Go, Ruby, 
 - [ivankovic/omnidiff](https://github.com/ivankovic/omnidiff) - Fast, robust, accurate diffing
 - [amenophis/arbalete](https://github.com/amenophis/arbalete) - Discontinued: Arbalete has ended and gets no more updates. It was an open-source browser for macOS inspired by Arc: vertical sidebar, Spaces, profiles and link routing. Rust on Chromium (CEF), native 
 - [shyim/riff](https://github.com/shyim/riff) - Riff is a fast, standalone Composer-compatible package manager written in Rust.
