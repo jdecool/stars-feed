@@ -247,7 +247,6 @@
 - [actions/runner](https://github.com/actions/runner) - The Runner for GitHub Actions :rocket:
 - [OpenSilver/OpenSilver](https://github.com/OpenSilver/OpenSilver) - Build Cross-Platform Apps with C#, VB.NET, or F# and XAML. One codebase. Six platforms. Powered by WebAssembly and .NET. Compatible with a growing subset of WPF.
 - [spectresystems/jarvis](https://github.com/spectresystems/jarvis) - Your robotic butler.
-- [0x7c13/Notepads](https://github.com/0x7c13/Notepads) - A modern, lightweight text editor with a minimalist design.
 - [unoplatform/calculator](https://github.com/unoplatform/calculator) - Uno Calculator: A simple yet powerful iOS/Android/WebAssembly/Linux C# port of the calculator that ships with Windows
 - [bitwarden/server](https://github.com/bitwarden/server) - Bitwarden infrastructure/backend (API, database, Docker, etc).
 - [microsoft/calculator](https://github.com/microsoft/calculator) - Windows Calculator: A simple yet powerful calculator that ships with Windows
@@ -297,6 +296,7 @@
 - [weigert/territory](https://github.com/weigert/territory) - 3D rendered proc-gen world test. C++ homebrew voxel engine for agent-driven prodedural generation / world simulation
 - [priyankchheda/algorithms](https://github.com/priyankchheda/algorithms) - Data Structure Libraries and Algorithms implementation
 - [unetbootin/unetbootin](https://github.com/unetbootin/unetbootin) - UNetbootin installs Linux/BSD distributions to a partition or USB drive
+- [0x7c13/Notepads](https://github.com/0x7c13/Notepads) - A modern, lightweight text editor with a minimalist design.
 - [diasurgical/devilution](https://github.com/diasurgical/devilution) - Diablo devolved - magic behind the 1996 computer game
 - [hellfire3d/SBSPSS](https://github.com/hellfire3d/SBSPSS) - The source code repository for the PlayStation 1 game, SpongeBob SquarePants: SuperSponge
 - [microsoft/terminal](https://github.com/microsoft/terminal) - The new Windows Terminal and the original Windows console host, all in the same place!
@@ -385,7 +385,7 @@
 - [redsheep/AngoraEditor](https://github.com/redsheep/AngoraEditor) - A simple phaser game editor
 - [poole/hyde](https://github.com/poole/hyde) - A brazen two-column theme for Jekyll.
 - [t32k/stylestats](https://github.com/t32k/stylestats) - StyleStats is a library to collect CSS statistics.
-- [neiesc/awesome-minimalist](https://github.com/neiesc/awesome-minimalist) - A curated list of awesome minimalist frameworks (simple and lightweight).
+- [neiesc/awesome-minimalist](https://github.com/neiesc/awesome-minimalist) - A curated list of minimalist frameworks and libraries — simple, lightweight, and focused on the essentials. Every section is sorted alphabetically.
 - [pygram/pygram](https://github.com/pygram/pygram) - An open source grammar analyzer.
 - [jasonhargrove/ghost-medium-theme](https://github.com/jasonhargrove/ghost-medium-theme) - A base theme for Ghost.org blogging platform powered by Node.js. This theme uses Handlebar.js, Twitter Bootstrap, and Font Awesome. Design inspired by Medium.com.
 - [stripe-archive/shop](https://github.com/stripe-archive/shop) - Single-page shop
@@ -395,6 +395,7 @@
 - [adamtornhill/code-maat](https://github.com/adamtornhill/code-maat) - A command line tool to mine and analyze data from version-control systems
 - [penpot/penpot](https://github.com/penpot/penpot) - Penpot: The open-source design platform for Product teams that need scalable collaboration.
 - [tonsky/FiraCode](https://github.com/tonsky/FiraCode) - Free monospaced font with programming ligatures
+- [damn/cdq](https://github.com/damn/cdq) - Cyber Dungeon Quest - Action Roleplaying Game written in Clojure
 - [someteam/acha](https://github.com/someteam/acha) - Git Achievements
 
 ## CoffeeScript 
@@ -517,7 +518,7 @@
 - [AkashRajpurohit/git-sync](https://github.com/AkashRajpurohit/git-sync) - 🔄 A simple tool to backup and sync your git repositories
 - [reSecureIt/BLAFS](https://github.com/reSecureIt/BLAFS) - A tool for Container Debloating that removes bloat and improves performance and security
 - [microsoft/typescript-go](https://github.com/microsoft/typescript-go) - Staging repo for development of native port of TypeScript
-- [buggregator/server](https://github.com/buggregator/server) - One local debugging server, one binary: catches errors, dumps, emails, logs, profiles and HTTP from your app in development. Speaks Sentry, Ray, VarDumper, Monolog, SMTP, XHProf. Mock server, Xdebug i
+- [buggregator/server](https://github.com/buggregator/server) - One binary. One command. Start debugging. See the errors, mail, HTTP calls, logs, dumps and LLM calls your app sends. No npm, no Node.js, no Docker, no account, nothing to configure. Your AI agent can
 - [monasticacademy/httptap](https://github.com/monasticacademy/httptap) - View HTTP/HTTPS requests made by any Linux program
 - [manjurulhoque/golang-job-portal](https://github.com/manjurulhoque/golang-job-portal) - A job portal application API using go-gin
 - [nobe4/slacked](https://github.com/nobe4/slacked) - You've been slacked!
@@ -1006,7 +1007,6 @@
 - [jenkinsci/gitlab-plugin](https://github.com/jenkinsci/gitlab-plugin) - A Jenkins plugin for interfacing with GitLab
 - [kodokojo/kodokojo](https://github.com/kodokojo/kodokojo) - Allow to manage Kodo Kojo project
 - [jenkinsci/blueocean-plugin](https://github.com/jenkinsci/blueocean-plugin) - Blue Ocean is a reboot of the Jenkins CI/CD User Experience
-- [damn/cdq](https://github.com/damn/cdq) - Cyber Dungeon Quest - Action Roleplaying Game written in Clojure
 - [graalvm/sulong](https://github.com/graalvm/sulong) - Obsolete repository. Moved to oracle/graal.
 - [Netflix/SimianArmy](https://github.com/Netflix/SimianArmy) - Tools for keeping your cloud operating in top form. Chaos Monkey is a resiliency tool that helps applications tolerate random instance failures.
 - [ewolff/microservice](https://github.com/ewolff/microservice) - Sample of a Microservice setup for my book. Based on Spring Cloud / Netflix / Java / Docker / Docker Compose / Docker Machine / Vagrant
@@ -1040,7 +1040,7 @@
 - [Osiris-Balonga/wobbi](https://github.com/Osiris-Balonga/wobbi) - Studio web pour créer, animer et exporter des mascottes SVG réutilisables.
 - [Kairos-commu/socle](https://github.com/Kairos-commu/socle) - Méthode et garde-fous pour travailler avec un agent de code sur un projet qui dure. Extrait de trois projets réels et de leurs incidents.
 - [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) - Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
-- [tt-a1i/archify](https://github.com/tt-a1i/archify) - Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Curso
+- [tt-a1i/archify](https://github.com/tt-a1i/archify) - Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill & MCP server for Claude Code,
 - [WorldFlowAI/everything-claude-code](https://github.com/WorldFlowAI/everything-claude-code) - Claude Code toolkit - agents, commands, skills, rules, and hooks for productive AI-assisted development
 - [flavien-ia/hypervibe-code](https://github.com/flavien-ia/hypervibe-code) - Hypervibe: open-source Claude Code plugin that bootstraps full-stack T3 web apps (Next.js, tRPC, Drizzle, Tailwind, shadcn/ui) with modular addons. Install: /plugin marketplace add flavien-ia/hypervib
 - [tpierrain/clepsydre](https://github.com/tpierrain/clepsydre) - A Fort Boyard–style water clock for your Claude Code context window — /clear before you're trapped in the context-rot room.
@@ -2165,7 +2165,7 @@
 - [GeniusesOfSymfony/WebSocketBundle](https://github.com/GeniusesOfSymfony/WebSocketBundle) - :part_alternation_mark: Websocket server for Symfony applications (powered by Ratchet), includes a Autobahn.JS based JavaScript client
 - [monicahq/monica](https://github.com/monicahq/monica) - Personal CRM and backend for your agents. Remember everything about your friends, family and business relationships.
 - [structurizr-php/structurizr-php](https://github.com/structurizr-php/structurizr-php) - 🗺 https://structurizr.com library for PHP - generate architecture diagrams from code
-- [sanchescom/php-wifi](https://github.com/sanchescom/php-wifi) - Cross-platform PHP library for Wi-Fi: scan, join, known networks, a Wi-Fi heatmap over your floor plan, wardriving with a map, and on Linux a hotspot and a watchdog that keeps a headless device (Raspb
+- [sanchescom/php-wifi](https://github.com/sanchescom/php-wifi) - Cross-platform PHP library for Wi-Fi: scan, join, known networks, a Wi-Fi scanner that finds the least busy channel, a Wi-Fi heatmap over your floor plan, wardriving with a map, and on Linux a hotspot
 - [webmozarts/console-parallelization](https://github.com/webmozarts/console-parallelization) - Enables the parallelization of Symfony Console commands.
 - [babeuloula/github-pr-review](https://github.com/babeuloula/github-pr-review) - Stop wasting time on code review, simplify you life with PR management on Github.
 - [Innmind/HttpTransport](https://github.com/Innmind/HttpTransport) - 
